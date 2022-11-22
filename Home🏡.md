@@ -38,4 +38,10 @@ _Deze opdracht is done als je:_
  _...een betere structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak_<br>
  _...container queries of media queries op basis van styles hebt gebruikt_
 
+## 🗺 Vind je weg door deze applicatie
+
+[💻 Code]
+
+
+
 
