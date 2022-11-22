@@ -1,5 +1,20 @@
 # Look and Feel (Sprint 4)
 
+_Voor deze leertaak gelden de gedragscriteria voor sprint 4:_
+
+_Samenwerken: Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback_<br>
+_Communiceren: Luistert naar wat een ander zegt en neemt dit serieus_<br>
+_Probleemoplossend vermogen: Analyseert een vraag en volgt de aangeboden oplossingsrichting_<br>
+_Probleemoplossend vermogen: Gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren_<br>
+_Lerend vermogen: Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze benoemen_<br>
+
+_Deze opdracht is done als:_
+
+ _...de door jou gemaakte onderdelen onderbouwd en aantoonbaar voldoen aan de huisstijl van de opdrachtgever_<br>
+ _...je hebt gewerkt volgens de verschillende fases van de development-lifecycle_<br>
+ _...je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)_<br>
+ _...de website op Github staat en een live url heeft_
+
 ## Analyseren 🔍
 
 ## Ontwerpen ✏️
