@@ -9,3 +9,7 @@
 ## Integreren ⚙
 
 ## Testen 🩺
+
+## Custom Properties🪄(deeltaak)
+
+
