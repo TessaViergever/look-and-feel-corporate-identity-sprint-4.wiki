@@ -40,6 +40,17 @@ _Deze opdracht is done als je:_
 
 ## Living Styleguide 🗺 (deeltaak) 
 
+_Deze deeltaak hoort bij het gedragscriterium:_
+<br>
+<br>
+_Samenwerken: Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback._
+
+_Deze opdracht is done als:_
+
+ _...een Interface Inventory is opgenomen in de wiki_<br>
+ _...een living styleguide is gemaakt met HTML en CSS_<br>
+ _...de living styleguide te bekijken is via Github pages_
+
 
 
 
