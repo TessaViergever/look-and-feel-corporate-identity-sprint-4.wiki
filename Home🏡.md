@@ -2,11 +2,9 @@
 
 _Voor deze leertaak gelden de gedragscriteria voor sprint 4:_
 
-_Samenwerken: Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback_<br>
 _Communiceren: Luistert naar wat een ander zegt en neemt dit serieus_<br>
 _Probleemoplossend vermogen: Analyseert een vraag en volgt de aangeboden oplossingsrichting_<br>
 _Probleemoplossend vermogen: Gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren_<br>
-_Lerend vermogen: Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze benoemen_<br>
 
 _Deze opdracht is done als:_
 
