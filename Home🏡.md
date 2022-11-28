@@ -15,7 +15,19 @@ _Deze opdracht is done als:_
 
 ## Analyseren 🔍
 
+- living style guide opdracht (geen huisstijl meegekregen vanuit opdrachtgever dus in overleg met groepje/opdrachtgever keuzes gemaakt)
+- besloten opnieuw te beginnen met dezelfde user story maar nu de huisstijl te implementeren
+- in nieuwe versie ook custom properties gebruiken (deeltaak)
+- feedback klasgenoten: groene achtergrond uit vorige versie niet nice: wellicht witte achtergrond?
+
 ## Ontwerpen ✏️
+
+plan van aanpak:
+- schets gebaseerd op oorspronkelijke idee maar nieuwe schets maken
+- atomic design: losse atom->molecule->organisms->templates->pages (en dan aparte molecules voor responsive) 
+- custom properties in css implementeren (deeltaak) -> bijv voor kleurthema op pagina (DRY!)
+- wireframe maken
+- nieuwe kleur groen van opdrachtgever 4E7141 (deze als custom property?)
 
 ## Bouwen 🛠
 
@@ -36,6 +48,26 @@ _Deze opdracht is done als je:_
  _...een betere structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak_<br>
  _...container queries of media queries op basis van styles hebt gebruikt_
 
+Analyseren: 
+<br>
+-> wat zijn custom properties? proberen te begrijpen wat het is en hoe ik het kan gebruiken.
+-> custom properties kun je gebruiken om terugkomende css variabelen te bundelen zodat je niet alles een voor een hoeft aan te passen. Zorgt voor nettere/beknoptere code, je herhaalt jezelf niet (DRY!) en je kunt bijv een kleur thema in een keer aanpassen = minder fout gevoelig. Dit doe je zo: 
+<br>
+:root {
+  --main-bg-color: brown;
+}
+<br>
+- bron: workshop Cyd
+- bron: https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties
+<br>
+Ontwerpen:<br>
+- nieuwe kleur groen van opdrachtgever 4E7141 -> rgb(78, 113, 65) (deze als custom property?)
+
+Bouwen:<br>
+Integreren:<br>
+Testen:
+
+
 ## Living Styleguide 🗺 (deeltaak) 
 
 _Deze deeltaak hoort bij het gedragscriterium:_
@@ -49,6 +81,19 @@ _Deze opdracht is done als:_
  _...een living styleguide is gemaakt met HTML en CSS_<br>
  _...de living styleguide te bekijken is via Github pages_
 
+<br>
+- living style guide opdracht (geen huisstijl meegekregen vanuit opdrachtgever dus in overleg met groepje/opdrachtgever keuzes gemaakt)
+
+
+
+
+------------------ notes random:
+pseudo-classes NAA
+
+a:link — when the user has not visited, hovered, or clicked on a link
+a:visited — after the user has visited the link
+a:hover — when the user hovers their mouse over the link
+a:active — as the user is clicking on the link
 
 
 
