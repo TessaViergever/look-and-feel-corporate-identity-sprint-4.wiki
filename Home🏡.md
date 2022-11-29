@@ -20,6 +20,10 @@ _Deze opdracht is done als:_
 - in nieuwe versie ook custom properties gebruiken (deeltaak)
 - feedback klasgenoten: groene achtergrond uit vorige versie niet nice: wellicht witte achtergrond?
 
+- geprobeerd mn eigen ontwerp aan te passen obv nieuwe huisstijl. Erg lelijk, zie voorbeeld:
+<img width="300" alt="25-11-22-PlantSwap-poging-huisstijl(iPhone SE)" src="https://user-images.githubusercontent.com/112861180/204537279-e1255def-8ae8-4738-9ac2-f18023504d2d.png">
+
+
 ## Ontwerpen ✏️
 
 plan van aanpak:
@@ -28,6 +32,8 @@ plan van aanpak:
 - custom properties in css implementeren (deeltaak) -> bijv voor kleurthema op pagina (DRY!)
 - wireframe maken
 - nieuwe kleur groen van opdrachtgever 4E7141 (deze als custom property?)
+
+
 
 ## Bouwen 🛠
 
