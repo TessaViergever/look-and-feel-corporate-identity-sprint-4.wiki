@@ -27,11 +27,17 @@ _Deze opdracht is done als:_
 ## Ontwerpen ✏️
 
 plan van aanpak:
-- schets gebaseerd op oorspronkelijke idee maar nieuwe schets maken
+- schets gebaseerd op oorspronkelijke idee maar nieuwe schets gemaakt:
+<br>
+<img width="600" alt="29-11-2022-plantswap-schets-sprint-4" src="https://user-images.githubusercontent.com/112861180/204537939-e342d925-313c-4569-ad1f-f1e9309ded95.jpeg">
+<br>
 - atomic design: losse atom->molecule->organisms->templates->pages (en dan aparte molecules voor responsive) 
 - custom properties in css implementeren (deeltaak) -> bijv voor kleurthema op pagina (DRY!)
 - wireframe maken
 - nieuwe kleur groen van opdrachtgever 4E7141 (deze als custom property?)
+-
+
+
 
 
 
