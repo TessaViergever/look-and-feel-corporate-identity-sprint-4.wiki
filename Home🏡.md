@@ -35,7 +35,7 @@ plan van aanpak:
 - custom properties in css implementeren (deeltaak) -> bijv voor kleurthema op pagina (DRY!)
 - wireframe maken
 - nieuwe kleur groen van opdrachtgever 4E7141 (deze als custom property?)
--
+- feedback van klasgenoten verwerkt (het grote groene vlak verwijderd en wit gebruikt als achtergrond)
 
 
 
@@ -43,11 +43,27 @@ plan van aanpak:
 
 ## Bouwen 🛠
 
+- mbv VSC mijn code van sprint 3 gestript en deels herschreven, de layout voor een groot deel behouden. 
+- footer toegevoegd met form voor nieuwsbrief (werkt nog niet)
+- extra buttons (of links die eruit zien als button) toegevoegd voor aanmelden workshop
+- navigatie menu toegevoegd in header (voor mobiel nog niet gelukt om hamburger menu te maken)
+- focus op mobile first bouwen en vanaf daar naar groter scherm
+
 ## Integreren ⚙
+
+- mbv github desktop commits gedaan
+- live link gemaakt op pages (nog wel updaten aan het eind van deze sprint zodat de nieuwste versie online staat)
 
 ## Testen 🩺
 
+- responsive testen
+- accessibility testen (evt sprint 3 checkpoint doen als ik hieraan toe kom)
+- nog doen: vragen aan klasgenoten of ze mijn site willen checken in hun browser/device (en issues inschieten)
+
 ## Custom Properties🪄(deeltaak)
+
+- extra uitleg gevraagd op gekkedingennamaakdinsdag
+- de theorie snap ik, toepassen zelf is nog niet gelukt, work in progress maar hoop dat ik het af krijg voor vrijdag (nu woensdagochtend)
 
 _Deze deeltaak hoort bij het gedragscriterium:_
 <br>
