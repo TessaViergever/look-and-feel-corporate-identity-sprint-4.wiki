@@ -10,9 +10,9 @@ _Probleemoplossend vermogen: Gebruikt aangeboden principes en conventies op het 
 _Deze opdracht is done als:_
 
  _...de door jou gemaakte onderdelen onderbouwd en aantoonbaar voldoen aan de huisstijl van de opdrachtgever_<br>
- _...je hebt gewerkt volgens de verschillende fases van de development-lifecycle_<br>
+ _✔je hebt gewerkt volgens de verschillende fases van de development-lifecycle_<br>
  _...je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)_<br>
- _...de website op Github staat en een live url heeft_
+ _✔de website op Github staat en een live url heeft_
 
 ***
 
