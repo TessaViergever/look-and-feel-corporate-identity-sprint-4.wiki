@@ -1,4 +1,5 @@
-# Look and Feel (Sprint 4)
+# Look and Feel Corporate Identity (leertaak - Sprint 4) 👁️
+
 
 _Voor deze leertaak gelden de gedragscriteria voor sprint 4:_
 
@@ -13,9 +14,11 @@ _Deze opdracht is done als:_
  _...je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)_<br>
  _...de website op Github staat en een live url heeft_
 
+***
+
 ## Analyseren 🔍
 
-- living style guide opdracht (geen huisstijl meegekregen vanuit opdrachtgever dus in overleg met groepje/opdrachtgever keuzes gemaakt)
+- [Living Styleguide](https://github.com/TessaViergever/look-and-feel-living-styleguide/wiki/Home-%F0%9F%8F%A1#living-styleguide-deeltaak---sprint-4-) opdracht (geen huisstijl meegekregen vanuit opdrachtgever dus in overleg met groepje/opdrachtgever keuzes gemaakt)
 - besloten opnieuw te beginnen met dezelfde user story maar nu de huisstijl te implementeren
 - in nieuwe versie ook custom properties gebruiken (deeltaak)
 - feedback klasgenoten: groene achtergrond uit vorige versie niet nice: wellicht witte achtergrond?
@@ -60,6 +63,8 @@ plan van aanpak:
 - accessibility testen (evt sprint 3 checkpoint doen als ik hieraan toe kom)
 - nog doen: vragen aan klasgenoten of ze mijn site willen checken in hun browser/device (en issues inschieten)
 
+***
+
 ## Custom Properties🪄(deeltaak)
 
 - extra uitleg gevraagd op gekkedingennamaakdinsdag
@@ -94,23 +99,6 @@ Ontwerpen:<br>
 Bouwen:<br>
 Integreren:<br>
 Testen:
-
-
-## Living Styleguide 🗺 (deeltaak) 
-
-_Deze deeltaak hoort bij het gedragscriterium:_
-<br>
-<br>
-_Samenwerken: Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback._
-
-_Deze opdracht is done als:_
-
- _...een Interface Inventory is opgenomen in de wiki_<br>
- _...een living styleguide is gemaakt met HTML en CSS_<br>
- _...de living styleguide te bekijken is via Github pages_
-
-<br>
-- living style guide opdracht (geen huisstijl meegekregen vanuit opdrachtgever dus in overleg met groepje/opdrachtgever keuzes gemaakt)
 
 
 
