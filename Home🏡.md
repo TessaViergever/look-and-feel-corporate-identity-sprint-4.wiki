@@ -19,11 +19,11 @@ _Deze opdracht is done als:_
 ## Analyseren 🔍
 
 - [Living Styleguide](https://github.com/TessaViergever/look-and-feel-living-styleguide/wiki/Home-%F0%9F%8F%A1#living-styleguide-deeltaak---sprint-4-) opdracht (geen huisstijl meegekregen vanuit opdrachtgever dus in overleg met groepje/opdrachtgever keuzes gemaakt)
-- besloten opnieuw te beginnen met dezelfde user story maar nu de huisstijl te implementeren
+- besloten opnieuw te beginnen met dezelfde user story maar nu de huisstijl (zoveel mogelijk) te implementeren
 - in nieuwe versie ook custom properties gebruiken (deeltaak)
-- feedback klasgenoten: groene achtergrond uit vorige versie niet nice: wellicht witte achtergrond?
+- feedback klasgenoten: groene achtergrond uit vorige versie niet nice: wellicht witte achtergrond? 
 
-- geprobeerd mn eigen ontwerp aan te passen obv nieuwe huisstijl. Erg lelijk, zie voorbeeld:
+- geprobeerd mn eigen ontwerp aan te passen obv nieuwe huisstijl. Vond ik erg bland, zie voorbeeld:
 <img width="300" alt="25-11-22-PlantSwap-poging-huisstijl(iPhone SE)" src="https://user-images.githubusercontent.com/112861180/204537279-e1255def-8ae8-4738-9ac2-f18023504d2d.png">
 
 
@@ -54,14 +54,14 @@ plan van aanpak:
 
 ## Integreren ⚙
 
-- mbv github desktop commits gedaan
-- live link gemaakt op pages (nog wel updaten aan het eind van deze sprint zodat de nieuwste versie online staat)
+- mbv GitHub desktop commits gedaan
+- live link gemaakt op pages
 
 ## Testen 🩺
 
 - responsive testen
 - accessibility testen (evt sprint 3 checkpoint doen als ik hieraan toe kom)
-- nog doen: vragen aan klasgenoten of ze mijn site willen checken in hun browser/device (en issues inschieten)
+- nog doen: vragen aan klasgenoten of ze mijn werk willen checken in hun browser/device (en issues inschieten)
 
 ***
 
